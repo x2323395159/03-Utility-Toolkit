@@ -7,7 +7,7 @@
 
 ## 安装指南 / Installation
 
-1. 下载 `utility_toolkit.zip` / *Download `utility_toolkit.zip`*
+1. 请在右侧 Releases 页面下载 `utility_toolkit.zip` （注意：请不要下载 Source code）。/ *Download `utility_toolkit.zip`*
 2. Blender → `编辑 (Edit)` → `偏好设置 (Preferences)` → `扩展 (Extensions)`
 3. 右上角下拉 → `从磁盘安装 (Install from Disk)` / *Top-right dropdown → `Install from Disk`*
 4. 选择 zip 文件，安装后勾选启用 / *Select the zip, enable after install*
@@ -21,6 +21,9 @@
 
 三大模块 —— 渲染优化，文件整理，实用工具。
 *Three modules with card-based layout. Click and go.*
+<img width="238" height="299" alt="image" src="https://github.com/user-attachments/assets/7f3420dd-12eb-4826-91f3-fe661b2762cd" />
+<img width="236" height="297" alt="image" src="https://github.com/user-attachments/assets/91959acf-a972-42da-95cb-b4c585cf2577" />
+<img width="235" height="232" alt="image" src="https://github.com/user-attachments/assets/afe8ba25-8a8c-413a-a7ad-8e8f0b7c5fd7" />
 
 ---
 

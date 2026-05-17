@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+
+id = "utility_toolkit"
+version = "1.0.0"
+name = "utility_toolkit"
+tagline = "渲染优化、文件整理、实用工具"
+maintainer = "121"
+type = "add-on"
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-2.0-or-later"]

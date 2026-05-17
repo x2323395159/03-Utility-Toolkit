@@ -1,0 +1,33 @@
+# =========================
+# Python 缓存文件 (必须忽略)
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# 打包与发布文件 (避免臃肿)
+# =========================
+*.zip
+*.tar.gz
+*.rar
+
+# =========================
+# 操作系统生成文件
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# 个人环境配置 (可选)
+# =========================
+.vscode/
+.idea/
+.cursorrules
+error.py
+*.ps1
+ref_inspector.py
+ref_instancer.py
+ref_material_clean.py
+ref_sync view and render.py
